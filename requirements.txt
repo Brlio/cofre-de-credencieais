@@ -1,0 +1,5 @@
+cryptography>=51.0
+customtkinter>=6.0
+winrt-runtime
+winrt-Windows.Foundation
+winrt-Windows.Security.Credentials.UI

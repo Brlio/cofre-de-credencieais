@@ -1,0 +1,22 @@
+# Build
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dados do cofre (nunca versionar)
+*.vault
+*.vault.bak
+*.vault.tmp
+hello.key
+
+# Sistema
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
